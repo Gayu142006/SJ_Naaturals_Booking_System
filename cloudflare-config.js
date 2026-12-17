@@ -41,3 +41,4 @@ function getCloudflareAuth() {
 }
 
 module.exports = { getCloudflareAuth };
+
