@@ -1,0 +1,20 @@
+{
+  "name": "sj-naaturals",
+  "version": "1.0.0",
+  "description": "SJ Naaturals - Premium Unisex Beauty Salon & Spa Web Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --watch --no-warnings server.js"
+  },
+  "keywords": [
+    "salon",
+    "beauty-parlour",
+    "spa",
+    "booking",
+    "hair",
+    "bridal"
+  ],
+  "author": "SJ Naaturals",
+  "license": "ISC"
+}
